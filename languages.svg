@@ -121,49 +121,6 @@ div.ellipsis {
 #gh-dark-mode-only:target .percent {
   color: #8b949e;
 }
-
-/* Vue Light */
-#background {
-  fill: #FFFEFE;
-  stroke: #E4E2E2;
-}
-
-th, h2 {
-  color: #41B883;
-  fill: #41B883;
-}
-
-.octicon {
-  fill: #41B883;
-}
-
-td, .lang, .percent {
-  color: #273849;
-}
-
-/* Vue Dark */
-#gh-dark-mode-only:target #background {
-  fill: #273849;
-  stroke: #E4E2E2;
-  stroke-width: 1px;
-}
-
-#gh-dark-mode-only:target th,
-#gh-dark-mode-only:target h2 {
-  color: #41B883;
-  fill: #41B883;
-}
-
-#gh-dark-mode-only:target .octicon {
-  fill: #41B883;
-}
-
-#gh-dark-mode-only:target td,
-#gh-dark-mode-only:target .lang,
-#gh-dark-mode-only:target .percent {
-  color: #FFFEFE;
-}
-  
 </style>
 <g>
 <rect x="5" y="5" id="background" />
