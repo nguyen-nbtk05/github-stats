@@ -59,7 +59,7 @@ const Repository = struct {
             self.lines_changed = 0;
             const authors = std.json.parseFromSliceLeaky(
                 []struct {
-                    author: struct { login: []const u8 },
+                    author: ?struct { login: []const u8 } = null,
                     weeks: []struct {
                         a: u32,
                         d: u32,
@@ -79,7 +79,8 @@ const Repository = struct {
                 return response.status;
             };
             for (authors) |o| {
-                if (!std.mem.eql(u8, o.author.login, user)) {
+                const author = o.author orelse continue;
+                if (!std.mem.eql(u8, author.login, user)) {
                     continue;
                 }
                 for (o.weeks) |week| {
